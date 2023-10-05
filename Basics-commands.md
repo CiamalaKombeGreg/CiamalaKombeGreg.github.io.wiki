@@ -75,12 +75,12 @@ grep apple test3
 ## chmod
 This command allow you to change the permission of every users for each file.
 
-# User type
+### User type
 * u : owner
 * g : group
 * o : others
 
-# Permissions
+### Permissions
 * r : allow you to read
 * w : allow you to write
 * x : allow you to execute
