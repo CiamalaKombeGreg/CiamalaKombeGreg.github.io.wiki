@@ -1,1 +1,6 @@
-Welcome to the CiamalaKombeGreg.github.io wiki!
+Welcome to my wiki! My name is Ciamala Kombe Greg and here is a little cheat sheet of several linux command that I found useful to remember.
+
+#Index
+
+2. Basic commands
+2. Advanced tools
