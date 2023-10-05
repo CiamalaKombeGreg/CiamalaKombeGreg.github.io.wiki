@@ -18,3 +18,24 @@ It create a new user or edit a former one. You can type it `adduser <pseudo>`.
 ```
 useradd Halima
 ```
+
+## groupadd
+it create a new group or edit a former one. You can type it `groupadd <group name>`.
+```
+groupadd 6te
+```
+
+## chgrp
+This command change the file ownership to a group. You can type it as `chgrp <group> <file>`.
+```
+chgrp 6te test.txt
+```
+
+## umask
+The command **umask** change permissions attributed to a file when creating it. It is a _0000_ in general. You can display it by typing `umask`.
+```
+umask #Display a 0000 umask
+umask 0002 #Now it's 0002
+```
+
+The permission of a file is determined by read = 4, write = 2 and execute = 1. Each type of users have a defined permissions from 0 to 7, if a permissions is set to 6 for example, then you while only have access to read and write because 4 + 2 = 6. The position of the 0 in the umask correspond to a type of user.
