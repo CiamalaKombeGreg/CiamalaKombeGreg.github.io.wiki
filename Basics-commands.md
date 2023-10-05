@@ -17,7 +17,7 @@ cd /home/system/documents
 cd documents
 ```
 
-There is also the possibility of using cd to step back in the parents directory by using `cd` alone which send you back to the root directory or `cd ..` who make you return to the parent directory of the current one.
+There is also the possibility of using cd to step back in the parents directory by using `cd` alone which send you back to the root directory or `cd ..` and `cd ../` who make you return to the parent directory of the current one.
 ```
 #I'm in documents and doing cd while send me back to system
 
@@ -46,3 +46,6 @@ The command `cat` show the output of a file if it exist. You can use by typing `
 ```
 cat test
 ```
+
+### mv
+Could be use for different result, you can use it to move a file or directory (`mv <source> <destination>`) but it is also possible to rename them by putting the exact same location as a destination, in short typing `mv <source> <new name>`.
