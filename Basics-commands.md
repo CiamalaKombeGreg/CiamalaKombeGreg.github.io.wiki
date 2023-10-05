@@ -49,3 +49,10 @@ cat test
 
 ### mv
 Could be use for different result, you can use it to move a file or directory (`mv <source> <destination>`) but it is also possible to rename them by putting the exact same location as a destination, in short typing `mv <source> <new name>`.
+```
+# to rename it test2
+mv test test2
+
+# to move to the parent directory
+mv test2 ../
+```
