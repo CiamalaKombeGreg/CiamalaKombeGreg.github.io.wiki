@@ -144,3 +144,6 @@ This command copy a file, you can directly copy it in a directory by specifying 
 mkdir copyDirectory
 cp test3 copyDirectory
 ```
+
+## head
+It is the opposite of 
