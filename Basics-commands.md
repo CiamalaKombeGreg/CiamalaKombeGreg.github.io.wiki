@@ -2,7 +2,7 @@
 ***
 
 ### man
-The command **man** display a small manual with a explanation of how to use a command. You can write it `man <command>`.
+The command **man** display a small manual with a explanation of how to use a command. You can write it `man <command>`. It is really useful as it give you all prefix that you can use with the command.
 ```
 man ls
 man mv
@@ -27,3 +27,9 @@ cd ..
 
 ### pwd
 This command give your current location. You can just type `pwd`.
+
+### mkdir
+It create a simple directory if it doesn't exist. You can write it `mkdir <directory>`.
+```
+mkdir test1
+```
