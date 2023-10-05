@@ -139,7 +139,7 @@ tail -n 2 test3
 ```
 
 ## cp
-This command copy a file, you can directly copy it in a directory by specifying it at the end. You can try cp <file> <destination directory>
+This command copy a file, you can directly copy it in a directory by specifying it at the end. You can try `cp <file> <destination directory>`.
 ```
 mkdir copyDirectory
 cp test3 copyDirectory
