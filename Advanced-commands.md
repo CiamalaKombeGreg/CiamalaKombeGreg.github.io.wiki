@@ -13,3 +13,9 @@ sort test.txt # > display as apple - bedroom - customer - gorilla - uranium
 ## who
 It show all users connected to the system. You can just type `who` in the shell.
 
+## useradd
+It create a new user or edit a former one. You can type it `user <pseudo>`.
+```
+useradd Halima
+```
+
