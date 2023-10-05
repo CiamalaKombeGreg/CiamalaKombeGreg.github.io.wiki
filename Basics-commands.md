@@ -132,7 +132,7 @@ rmdir directTest
 ```
 
 ## tail
-The command tail display lines of a file. With the option _-n_, you can display only the last lines of a files, use `tail -n <option> <file>` for example.
+The command tail display the last lines of a file. With the option _-n_, you can display a determined number of lines, use `tail -n <option> <file>` for example.
 ```
 #Display the two last lines of the file
 tail -n 2 test3
