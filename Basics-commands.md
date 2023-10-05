@@ -132,7 +132,7 @@ rmdir directTest
 ```
 
 ## tail
-The command tail display the last lines of a file. With the option _-n_, you can display a determined number of lines, use `tail -n <option> <file>` for example.
+The command tail display the last lines of a file. With the option _-n_, you can display a determined number of lines, use `tail <option> <file>` for example.
 ```
 #Display the two last lines of the file
 tail -n 2 test3
@@ -146,4 +146,9 @@ cp test3 copyDirectory
 ```
 
 ## head
-It is the opposite of 
+It is the opposite of [tail](https://github.com/CiamalaKombeGreg/CiamalaKombeGreg.github.io/wiki/Basics-commands#tail) which this time display the first lines of a file, you can type it as `head <option> <file>`.
+```
+#Show the three first lines of the file.
+head -n 2 test3
+```
+```
