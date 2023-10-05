@@ -2,5 +2,5 @@ Welcome to my wiki! My name is Ciamala Kombe Greg and here is a little cheat she
 
 # Index
 
-2. Basic commands
+1. [Basic commands](https://github.com/CiamalaKombeGreg/CiamalaKombeGreg.github.io/wiki/Basics-commands)
 2. [Advanced commands](https://github.com/CiamalaKombeGreg/CiamalaKombeGreg.github.io/wiki/Advanced-commands)
