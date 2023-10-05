@@ -137,3 +137,10 @@ The command tail display lines of a file. With the option _-n_, you can display 
 #Display the two last lines of the file
 tail -n 2 test3
 ```
+
+## cp
+This command copy a file, you can directly copy it in a directory by specifying it at the end. You can try cp <file> <destination directory>
+```
+mkdir copyDirectory
+cp test3 copyDirectory
+```
