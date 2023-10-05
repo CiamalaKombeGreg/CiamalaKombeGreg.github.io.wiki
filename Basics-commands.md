@@ -17,4 +17,10 @@ cd /home/system/documents
 cd documents
 ```
 
+There is also the possibility to use cd to go back in the parents directory by using `cd` alone which send you back to the root directory or `cd ..` who make you return to the parent directory of the current one.
+```
+#I'm in documents and doing cd while send me back to system
 
+cd /home/system/documents
+cd ..
+```
