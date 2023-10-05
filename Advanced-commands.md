@@ -18,4 +18,3 @@ It create a new user or edit a former one. You can type it `user <pseudo>`.
 ```
 useradd Halima
 ```
-
