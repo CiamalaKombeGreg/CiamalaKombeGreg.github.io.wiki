@@ -1,14 +1,14 @@
 # Basic commands of linux shell
 ***
 
-### man
+## man
 The command **man** display a small manual with a explanation of how to use a command. You can write it `man <command>`. It is really useful as it give you all prefix that you can use with the command.
 ```
 man ls
 man mv
 ```
 
-### cd
+## cd
 The command **cd** allow you to navigate between directories. You can change from the current directory to another one by typing the name of the directory you want to go in `cd <directory>`, with the directory path `cd /<directory>/<directory>/<directory>`.
 ```
 #I'm in system and I want to go in the directory documents
@@ -25,29 +25,29 @@ cd /home/system/documents
 cd ..
 ```
 
-### pwd
+## pwd
 This command give your current location. You can just type `pwd`.
 
-### mkdir
+## mkdir
 It create a simple directory if it doesn't exist. You can write it `mkdir <directory>`.
 ```
 mkdir test1
 ```
 
-### touch
+## touch
 It can help create a simple file if it doesn't exit, but it principally update the access and modification time of a existing file to the current one.
 You can type it `touch <file>`.
 ```
 touch test
 ```
 
-### cat
+## cat
 The command `cat` show the output of a file if it exist. You can use by typing `cat <file>`.
 ```
 cat test
 ```
 
-### mv
+## mv
 Could be use for different result, you can use it to move a file or directory (`mv <source> <destination>`) but it is also possible to rename them by putting the exact same location as a destination, in short typing `mv <source> <new name>`.
 ```
 # to rename it test2
@@ -57,18 +57,44 @@ mv test test2
 mv test2 ../
 ```
 
-### rm
+## rm
 This command delete directory and files from the emplacement. You can delete them with `rm <directory/file>`.
 ```
 rm test2
 ```
 
-### grep
-The command grep research a pattern of letters and word present in a file. For example, by typing `grep galaxie test2` you would be able to find any iteration of the word _"galaxie"_ in the file _"test2"_. You can type it `grep <pattern> <file>`.
+## grep
+The command `grep` research a pattern of letters and word present in a file. For example, by typing `grep galaxie test2` you would be able to find any iteration of the word _"galaxie"_ in the file _"test2"_. You can type it `grep <pattern> <file>`.
 ```
 #There is a text written in the file test3 with two times the word "apple"
 
 touch test3 # > "I like to eat apple with my families during free times, a fruit like a apple is good for health."
 grep apple test3
 ```
+
+## chmod
+This command allow you to change the permission of every users for each file.
+
+# User type
+* u : owner
+* g : group
+* o : others
+
+# Permissions
+* r : allow you to read
+* w : allow you to write
+* x : allow you to execute
+
+These are prefix you can use to give specific instructions on how the file may interact with users.
+The general writing is chmod `<user + permissions> <file>`.
+```
+chmod u+r test3 # Allow the owner to read the file test3
+
+chmod go+w test3 # Allow the member of a group and the others users to write in test3
+
+chmod g-x, u+rw test3 #Disable the execute option for a group but make it possible for the owner to read and write in test3
+
+chmod u=rwx, g=rw, o= test3 #Give every permissions for the owner, the permissions to read and write for a group and disable everything for others
+```
+
 
