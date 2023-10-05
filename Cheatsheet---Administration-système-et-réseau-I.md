@@ -1,1 +1,3 @@
-Welcome to the CiamalaKombeGreg.github.io wiki!
+### Basic commands of linux shell
+
+# Man
