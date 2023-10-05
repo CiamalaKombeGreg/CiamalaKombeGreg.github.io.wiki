@@ -1,3 +1,3 @@
-### Basic commands of linux shell
+# Basic commands of linux shell
 
-# Man
+### Man
