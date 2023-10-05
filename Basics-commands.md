@@ -33,3 +33,16 @@ It create a simple directory if it doesn't exist. You can write it `mkdir <direc
 ```
 mkdir test1
 ```
+
+### touch
+It can help create a simple file if it doesn't exit, but it principally update the access and modification time of a existing file to the current one.
+You can type it `touch <file>`.
+```
+touch test
+```
+
+### cat
+The command `cat` show the output of a file if it exist. You can use by typing `cat <file>`.
+```
+cat test
+```
