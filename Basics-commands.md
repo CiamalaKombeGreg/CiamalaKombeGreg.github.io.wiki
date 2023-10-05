@@ -56,3 +56,19 @@ mv test test2
 # to move to the parent directory
 mv test2 ../
 ```
+
+### rm
+This command delete directory and files from the emplacement. You can delete them with `rm <directory/file>`.
+```
+rm test2
+```
+
+### grep
+The command grep research a pattern of letters and word present in a file. For example, by typing `grep galaxie test2` you would be able to find any iteration of the word _"galaxie"_ in the file _"test2"_. You can type it `grep <pattern> <file>`.
+```
+#There is a text written in the file test3 with two times the word "apple"
+
+touch test3 # > "I like to eat apple with my families during free times, a fruit like a apple is good for health."
+grep apple test3
+```
+
