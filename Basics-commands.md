@@ -42,7 +42,7 @@ touch test
 ```
 
 ## cat
-The command `cat` show the output of a file if it exist. You can use by typing `cat <file>`.
+The command **cat** show the output of a file if it exist. You can use it by typing `cat <file>`.
 ```
 cat test
 ```
@@ -58,13 +58,13 @@ mv test2 ../
 ```
 
 ## rm
-This command delete directory and files from the emplacement. You can delete them with `rm <directory/file>`.
+This command delete files from the emplacement. You can delete them with `rm <file>`.
 ```
 rm test2
 ```
 
 ## grep
-The command `grep` research a pattern of letters and word present in a file. For example, by typing `grep galaxie test2` you would be able to find any iteration of the word _"galaxie"_ in the file _"test2"_. You can type it `grep <pattern> <file>`.
+The command **grep** research a pattern of letters and word present in a file. For example, by typing `grep galaxie test2` you would be able to find any iteration of the word _"galaxie"_ in the file _"test2"_. You can type it `grep <pattern> <file>`.
 ```
 #There is a text written in the file test3 with two times the word "apple"
 
@@ -75,12 +75,12 @@ grep apple test3
 ## chmod
 This command allow you to change the permission of every users for each file.
 
-### User type
+### _User type_
 * u : owner
 * g : group
 * o : others
 
-### Permissions
+### _Permissions_
 * r : allow you to read
 * w : allow you to write
 * x : allow you to execute
@@ -97,4 +97,30 @@ chmod g-x, u+rw test3 #Disable the execute option for a group but make it possib
 chmod u=rwx, g=rw, o= test3 #Give every permissions for the owner, the permissions to read and write for a group and disable everything for others
 ```
 
+## ifconfig
+Display and configure all network interfaces. You can type it as `ifconfig`.
+
+## chown
+This command grant the ownership to another user. You can type it `chown <new owner> <file>`.
+```
+chown user1 test3
+```
+
+## traceroute
+This command print the route taken by packets to a network host. You can type it `traceroute <ip>`.
+```
+#This line give you the route to the dns server provided by google.
+
+traceroute 8.8.8.8
+```
+
+## ls
+The command **ls** show a list of contents in the directory. It a numerous option that can allow you to display particular informations. The general writing is `ls`, you can also try `ls -l`, `ls -i`, `ls -a`, ...
+
+## echo
+This command returns the outputs of the arguments that are given to him, it's possible to write in a file with that command by using indicators like **>**. The general command is `echo <argument>`.
+```
+#I'm writing the message "Hello" in the file test3
+echo hello > test3
+```
 
