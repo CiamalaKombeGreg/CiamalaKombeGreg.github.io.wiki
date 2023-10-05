@@ -124,3 +124,16 @@ This command returns the outputs of the arguments that are given to him, it's po
 echo hello > test3
 ```
 
+## rmdir
+In the same plage as rm, it allow you to delete a _directory_. You can write it as `rmdir <directory>`.
+```
+mkdir directTest
+rmdir directTest
+```
+
+## tail
+The command tail display lines of a file. With the option _-n_, you can display only the last lines of a files, use `tail -n <option> <file>` for example.
+```
+#Display the two last lines of the file
+tail -n 2 test3
+```
